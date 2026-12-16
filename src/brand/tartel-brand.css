@@ -1,0 +1,105 @@
+/**
+ * Tartel brand tokens — Phase 0
+ * Source: tartel.org + plans/tartel-erp-scope.plan.md §0
+ * Import into the ERP UI; do not invent a new palette.
+ */
+
+:root {
+  /* Brand colors */
+  --tartel-primary: #710d21;
+  --tartel-primary-hover: #510414;
+  --tartel-secondary: #f37921;
+  --tartel-rose: #d34c67;
+  --tartel-blush-1: #fbf2f4;
+  --tartel-blush-2: #f2cbd3;
+
+  /* Text */
+  --tartel-text: #555555;
+  --tartel-text-title: #242424;
+  --tartel-accent-black: #000000;
+
+  /* Surfaces */
+  --tartel-surface: #ffffff;
+  --tartel-muted-1: #f5f5f5;
+  --tartel-muted-2: #eaeaea;
+  --tartel-panel-warm-1: #fffef2;
+  --tartel-panel-warm-2: #fffaf1;
+  --tartel-panel-cool: #eaf6fa;
+
+  /* Shape */
+  --tartel-radius: 15px;
+  --tartel-radius-lg: 20px;
+
+  /* Typography */
+  --tartel-font: "Waratel", Arial, Helvetica, sans-serif;
+  --tartel-font-bold: "Waratel Bold", "Waratel", Arial, Helvetica, sans-serif;
+  --tartel-font-size-base: 18px;
+  --tartel-font-size-nav: 13px;
+
+  /* Logos (hotlink from live site; prefer vendoring for production) */
+  --tartel-logo-full: url("https://tartel.org/wp-content/uploads/2024/02/logo1.svg");
+  --tartel-logo-mark: url("https://tartel.org/wp-content/uploads/2024/02/fav-01.svg");
+
+  /* Logo display widths (site parity) */
+  --tartel-logo-width: 290px;
+  --tartel-logo-width-sticky: 150px;
+}
+
+html {
+  direction: rtl;
+}
+
+body {
+  color: var(--tartel-text);
+  background-color: var(--tartel-surface);
+  font-family: var(--tartel-font);
+  font-size: var(--tartel-font-size-base);
+}
+
+.tartel-heading,
+h1,
+h2,
+h3 {
+  color: var(--tartel-text-title);
+  font-family: var(--tartel-font-bold);
+}
+
+.tartel-btn-primary {
+  background-color: var(--tartel-primary);
+  color: var(--tartel-surface);
+  border-radius: var(--tartel-radius);
+}
+
+.tartel-btn-primary:hover,
+.tartel-btn-primary:focus-visible {
+  background-color: var(--tartel-primary-hover);
+}
+
+.tartel-btn-secondary {
+  background-color: var(--tartel-secondary);
+  color: var(--tartel-surface);
+  border-radius: var(--tartel-radius);
+}
+
+.tartel-logo {
+  display: block;
+  width: var(--tartel-logo-width);
+  max-width: 100%;
+  height: auto;
+  background-image: var(--tartel-logo-full);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+
+.tartel-logo--sticky {
+  width: var(--tartel-logo-width-sticky);
+}
+
+.tartel-logo-mark {
+  width: 60px;
+  height: 60px;
+  background-image: var(--tartel-logo-mark);
+  background-repeat: no-repeat;
+  background-size: contain;
+}
