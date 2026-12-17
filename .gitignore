@@ -12,6 +12,12 @@ dist
 dist-ssr
 *.local
 
+# Standalone Windows launcher build artifacts
+standalone/dist/
+standalone/*.exe
+standalone/Tartel.exe
+
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
